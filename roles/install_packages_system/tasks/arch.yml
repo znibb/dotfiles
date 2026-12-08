@@ -25,6 +25,7 @@
       - net-tools # netstat etc
       - nfs-utils
       - nmap # ncat etc
+      - nss-mdns
       - openssh # ssh-keygen etc
       - powertop # power monitoring
       - python-pip
