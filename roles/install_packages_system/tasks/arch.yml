@@ -19,6 +19,7 @@
       - fzf # fuzzy-finder
       - git
       - gping # ping but with a graph
+      - just # make-esque command scripting
       - jq # command line JSON processor
       - man
       - ncdu # ncurses `du` frontend
