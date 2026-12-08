@@ -1,5 +1,5 @@
 [Layout]
 LayoutList=se
-Options=fkeys:basic_13-24,kpdl:dot
+Options=fkeys:basic_13-24,kpdl:dot,lv3:ralt_switch_multikey,compose:ralt
 ResetOldOptions=true
 Use=true
