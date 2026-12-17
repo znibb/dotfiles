@@ -46,8 +46,8 @@
   ansible.builtin.copy:
     dest: /etc/security/limits.d/99-gaming.conf
     content: |
-      {{ ansible_facts.env.USER }} soft nofile 524288
-      {{ ansible_facts.env.USER }} hard nofile 524288
+      * soft nofile 524288
+      * hard nofile 524288
     owner: root
     group: root
     mode: "0644"
